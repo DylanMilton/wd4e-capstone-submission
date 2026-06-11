@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sakura Sushi</title>
+    <link rel="icon" href="imgs/sakura-logo-dark.svg">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&display=swap" rel="stylesheet">
+
+    <link href="css/style.css" rel="stylesheet">
+</head>
+<body class="d-flex flex-column min-vh-100">
+    
+    <!-- Navbar -->
+
+    <header>
+        <nav class="navbar navbar-expand-md fixed-top bg-primary" data-bs-theme="dark">
+            <div class="container">
+                <a class="navbar-brand d-flex align-items-center" href="#">
+                    <img src="imgs/sakura-logo-light.svg" alt="Sakura logo" width="24" class="d-inline-block me-2">
+                    Sakura Sushi
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar-toggler" aria-controls="navbar-toggler" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbar-toggler">
+                    <ul class="navbar-nav me-auto mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">About us</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#menu">Menu</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#find-us">Find us</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Page 1 - About us -->
+
+        <div class="about-us-background">
+            <img src="imgs/hero-sushi.jpg" class="hero-image" alt="Delicious sushi rolls with shrimp and vegetables on a textured surface.">
+            <section id="about-us" class="container-fluid container-md mt-0">
+                <div class="row align-items-top">
+
+                    <div class="about-us-container col-md-6 order-2 order-md-1 my-md-5 pb-3">
+                        <h1>About us</h1>
+                        <p class="lead text-body-secondary"> We are a small first-class sushi restaurant in the heart of Toronto.</p>
+                        <p>Welcome to Sakura Sushi, we are passionate about serving fresh, expertly crafted sushi and authentic Japanese-inspired dishes in a warm and inviting atmosphere. Our chefs carefully select quality ingredients and prepare each dish with attention to detail, ensuring a memorable dining experience for every guest. Whether you're joining us for a quick lunch, a special celebration, or an evening out, Sakura Sushi is dedicated to delivering exceptional flavor and outstanding service. We take pride in combining traditional Japanese techniques with exceptional hospitality to create an unforgettable dining experience for every customer.</p>
+                        <div class="d-flex justify-content-start justify-content-md-end">
+                            <a href="#find-us" class="btn btn-lg btn-primary mt-2">Come visit us</a>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 order-1 order-md-2"></div>
+
+                </div>
+            </section>
+        </div>
+
+        <!-- Page 2 - Menu -->
+
+        <section id="menu" class="container">
+
+            <h1>Menu</h1>
+            <p class="lead text-body-secondary">Browse our selection of fresh sushi, sashimi, and Japanese-inspired dishes, expertly prepared by our skilled chefs.</p>
+
+            <label for="filter-menu" class="form-label">Filter menu by category</label>
+            <div class="row">
+                <div class="col-md-6">
+                    <select id="filter-menu" class="form-select form-select-lg" aria-label="Filter menu">
+                        <option selected>Show All</option>
+                        <option value="1">Sushi</option>
+                        <option value="2">Specials</option>
+                        <option value="3">Drinks</option>
+                        <option value="4">Desserts</option>
+                    </select>
+                </div>
+                <div class="col-md-6"></div>
+            </div>
+
+            <div class="row mt-4">
+
+                <div class="col-sm-6 col-lg-4 mb-4 js-card">
+                    <div class="card">
+                        <img src="imgs/salmon-nigiri.jpg" class="card-img-top" alt="">
+                        <div class="card-body">
+                            <h2 class="card-title h5">Salmon Nigiri</h2>
+                            <h3 class="card-subtitle h6 mb-2 text-body-secondary">Sushi</h3>
+                            <p class="card-text">Fresh slices of premium salmon served over perfectly seasoned sushi rice. A simple and traditional sushi favourite.</p>
+                            <p class="card-text lead">$6.50</p>
+                        </div>
+                        <div class="card-footer">
+                            <a href="" class="card-link">More details</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-sm-6 col-lg-4 mb-4 js-card">
+                    <div class="card">
+                        <img src="imgs/spicy-tuna-roll.jpg" class="card-img-top" alt="">
+                        <div class="card-body">
+                            <h2 class="card-title h5">Spicy Tuna Roll</h2>
+                            <h3 class="card-subtitle h6 mb-2 text-body-secondary">Sushi</h3>
+                            <p class="card-text">Fresh tuna mixed with spicy mayo and crisp cucumber, wrapped in nori and sushi rice.</p>
+                            <p class="card-text lead">$9.50</p>
+                        </div>
+                        <div class="card-footer">
+                            <a href="" class="card-link">More details</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-sm-6 col-lg-4 mb-4 js-card">
+                    <div class="card">
+                        <img src="imgs/dragon-roll.jpg" class="card-img-top" alt="">
+                        <div class="card-body">
+                            <h2 class="card-title h5">Dragon Roll</h2>
+                            <h3 class="card-subtitle h6 mb-2 text-body-secondary">Sushi <span class="badge text-bg-primary">Specials</span></h3>
+                            <p class="card-text">Fresh tempura prawn, avocado, and cucumber wrapped in sushi rice and topped with rich eel sauce.</p>
+                            <p class="card-text lead">$12.00</p>
+                        </div>
+                        <div class="card-footer">
+                            <a href="" class="card-link">More details</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-sm-6 col-lg-4 mb-4 js-card">
+                    <div class="card">
+                        <img src="imgs/chicken-gyoza.jpg" class="card-img-top" alt="">
+                        <div class="card-body">
+                            <h2 class="card-title h5">Chicken Gyoza</h2>
+                            <h3 class="card-subtitle h6 mb-2 text-body-secondary"><span class="badge text-bg-primary">Specials</span></h3>
+                            <p class="card-text">Pan-fried Japanese dumplings filled with seasoned chicken and vegetables, served with a savoury dipping sauce.</p>
+                            <p class="card-text lead">$6.95</p>
+                        </div>
+                        <div class="card-footer">
+                            <a href="" class="card-link">More details</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-sm-6 col-lg-4 mb-4 js-card">
+                    <div class="card">
+                        <img src="imgs/miso-soup.jpg" class="card-img-top" alt="">
+                        <div class="card-body">
+                            <h2 class="card-title h5">Miso Soup</h2>
+                            <h3 class="card-subtitle h6 mb-2 text-body-secondary"><span class="badge text-bg-primary">Specials</span></h3>
+                            <p class="card-text">A comforting Japanese soup made with miso paste, tofu, seaweed, and spring onions.</p>
+                            <p class="card-text lead">$3.95</p>
+                        </div>
+                        <div class="card-footer">
+                            <a href="" class="card-link">More details</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-sm-6 col-lg-4 mb-4 js-card">
+                    <div class="card">
+                        <img src="imgs/green-tea.jpg" class="card-img-top" alt="">
+                        <div class="card-body">
+                            <h2 class="card-title h5">Green Tea</h2>
+                            <h3 class="card-subtitle h6 mb-2 text-body-secondary">Drinks</h3>
+                            <p class="card-text">Traditional Japanese green tea brewed fresh and served hot.</p>
+                            <p class="card-text lead">$2.50</p>
+                        </div>
+                        <div class="card-footer">
+                            <a href="" class="card-link">More details</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-sm-6 col-lg-4 mb-4 js-card">
+                    <div class="card">
+                        <img src="imgs/ramune-soda.jpg" class="card-img-top" alt="">
+                        <div class="card-body">
+                            <h2 class="card-title h5">Ramune Soda</h2>
+                            <h3 class="card-subtitle h6 mb-2 text-body-secondary">Drinks</h3>
+                            <p class="card-text">A refreshing Japanese fizzy drink known for its unique marble-sealed bottle.</p>
+                            <p class="card-text lead">$3.50</p>
+                        </div>
+                        <div class="card-footer">
+                            <a href="" class="card-link">More details</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-sm-6 col-lg-4 mb-4 js-card">
+                    <div class="card">
+                        <img src="imgs/matcha-ice-cream.jpg" class="card-img-top" alt="">
+                        <div class="card-body">
+                            <h2 class="card-title h5">Matcha Ice Cream</h2>
+                            <h3 class="card-subtitle h6 mb-2 text-body-secondary">Desserts <span class="badge text-bg-primary">Specials</span></h3>
+                            <p class="card-text">Rich and creamy ice cream infused with authentic Japanese green tea flavour.</p>
+                            <p class="card-text lead">$4.50</p>
+                        </div>
+                        <div class="card-footer">
+                            <a href="" class="card-link">More details</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-sm-6 col-lg-4 mb-4 js-card">
+                    <div class="card">
+                        <img src="imgs/dorayaki-pancakes.jpg" class="card-img-top" alt="">
+                        <div class="card-body">
+                            <h2 class="card-title h5">Dorayaki Pancakes</h2>
+                            <h3 class="card-subtitle h6 mb-2 text-body-secondary">Desserts</h3>
+                            <p class="card-text">Traditional Japanese pancakes filled with sweet red bean paste.</p>
+                            <p class="card-text lead">$4.75</p>
+                        </div>
+                        <div class="card-footer">
+                            <a href="" class="card-link">More details</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-sm-6 col-lg-4 mb-4 js-card">
+                    <div class="card">
+                        <img src="imgs/strawberry-mochi.jpg" class="card-img-top" alt="">
+                        <div class="card-body">
+                            <h2 class="card-title h5">Strawberry Mochi</h2>
+                            <h3 class="card-subtitle h6 mb-2 text-body-secondary">Desserts</h3>
+                            <p class="card-text">Soft and chewy mochi filled with sweet strawberry cream for a refreshing dessert.</p>
+                            <p class="card-text lead">$5.25</p>
+                        </div>
+                        <div class="card-footer">
+                            <a href="" class="card-link">More details</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <hr>
+        </section>
+
+        <!-- Page 3 - Find us -->
+
+        <section id="find-us" class="container">
+            <h1>Find us</h1>
+            <p class="lead text-body-secondary">Conveniently located in downtown Toronto, Sakura Sushi welcomes you to experience exceptional Japanese cuisine.</p>
+            <h2 class="h5">Address</h2>
+            <p>7020-7080, 7010 Warden Ave., Markham, ON L3R 5Y3, Canada</p>
+            <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d368639.5166202171!2d-79.6803525!3d43.7936914!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89d4d38615ad9d85%3A0x9e34c2550bbfa535!2sSakura%20Sushi!5e0!3m2!1sen!2suk!4v1780951963138!5m2!1sen!2suk" width="800" height="600" style="border: 2px solid rgba(33, 37, 41, 0.75);" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+
+    <footer class="footer mt-auto py-5 bg-primary-subtle">
+        <div class="container">
+            <h2 class="h5">Socials</h2>
+            <div class="row">
+                <div class="col-md-4">
+                    <a class="link-secondary text-decoration-none" href="">Instagram</a>
+                </div>
+                <div class="col-md-4">
+                    <a class="link-secondary text-decoration-none" href="">Facebook</a>
+                </div>
+                <div class="col-md-4">
+                    <a class="link-secondary text-decoration-none" href="">Twitter</a>
+                </div>
+            </div>
+            <p class="mt-5">
+                <a href="#">Back to top</a>
+            </p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script src="js/filter-menu.js"></script>
+</body>
+</html>

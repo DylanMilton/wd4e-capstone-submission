@@ -1,0 +1,179 @@
+/* Colours */
+
+body {
+    background-color: #fffde9;
+}
+
+.card {
+    background-color: #fffef0;
+}
+
+.form-select, .card-footer {
+    background-color: #fffbd3;
+}
+
+hr, .card-footer, .card-body{
+    border-top: 2px solid rgba(33, 37, 41, 0.75);
+    opacity: 1;
+}
+
+.navbar {
+    border-bottom: 2px solid rgba(33, 37, 41, 0.75);
+}
+
+.navbar-brand, .nav-link, .btn-primary {
+    color: #fffde9;
+}
+
+:root {
+    --bs-primary: var(--bs-pink);
+    --bs-primary-rgb: 214, 51, 132;
+
+    --bs-primary-bg-subtle: #f8d7e6;
+    --bs-primary-border-subtle: #f1a8c8;
+}
+
+.btn-primary {
+    background-color: var(--bs-primary);
+    border-color: var(--bs-primary);
+}
+
+.btn-primary:hover,
+.btn-primary:focus,
+.btn-primary:focus-visible,
+.btn-primary:active,
+.btn-primary.active,
+.btn-primary.show,
+.btn-check:checked + .btn-primary,
+.btn-primary:not(:disabled):not(.disabled):active {
+    background-color: rgba(214, 51, 132, 0.5);
+    border-color: rgba(214, 51, 132, 0.5);
+}
+
+.btn, .card, .form-select {
+    border: 2px solid rgba(33, 37, 41, 0.75);
+}
+
+.about-us-container {
+    background-color: #fffbd3;
+    border: 2px solid rgba(33, 37, 41, 0.75);
+}
+
+/* Typography */
+
+.navbar-brand, h1 {
+    font-family: "Abril Fatface", serif;
+}
+
+/* Layout */
+
+body {
+    min-height: 100vh;
+    padding-top: 56px;
+}
+
+h1 {
+    margin-top: 1.5rem;
+}
+
+iframe {
+    width: 100%;
+    height: 400;
+}
+
+section {
+    margin-bottom: 3rem;
+}
+
+#about-us {
+    margin-top: 40px;
+}
+
+.card-img-top {
+    height: 200px;
+    object-fit: cover;
+}
+
+hr {
+    margin-top: 3rem;
+}
+
+.form-select, .card, .card-img-top, .btn {
+    border-radius: 0;
+}
+
+.hero-image {
+    height: 280px;
+    width: 100vw;
+    object-fit: cover;
+}
+
+/* Custom Toggler */
+
+.navbar-toggler-icon {
+    background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 32 32' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='rgb(255, 253, 233)' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 8h24M4 16h24M4 24h24'/%3E%3C/svg%3E");
+}
+
+.navbar-toggler {
+    border-color: rgb(255, 253, 233);
+    border-radius: 0;
+}
+
+/* Scrolling fix */
+
+#menu, #find-us {
+    scroll-margin-top: 80px;
+}
+
+/* Media Queries */
+
+@media (min-width: 576px) {
+
+    .card {
+        height: 504px;
+    }
+
+    #about-us {
+        margin-left: calc(50% - 50vw);
+    }
+
+}
+
+@media (min-width: 768px) {
+
+    #about-us {
+        margin-left: auto;
+    }
+
+    .card {
+        height: 460px;
+    }
+
+    .about-us-background {
+        background: url("/imgs/hero-sushi.jpg") center center no-repeat;
+        background-size: cover;
+    }
+
+    .about-us-container {
+        margin-left: 12px;
+    }
+
+    .hero-image {
+        display: none;
+    }
+
+}
+
+@media (min-width: 992px) {
+
+    .card {
+        height: 480px;
+    }
+}
+
+@media (min-width: 1200px) {
+    .card {
+        height: 460px;
+    }
+
+}
