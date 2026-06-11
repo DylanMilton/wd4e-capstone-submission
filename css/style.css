@@ -150,7 +150,7 @@ hr {
     }
 
     .about-us-background {
-        background: url("/imgs/hero-sushi.jpg") center center no-repeat;
+        background: url("../imgs/hero-sushi.jpg") center center no-repeat;
         background-size: cover;
     }
 
